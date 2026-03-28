@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Олександр Капітонов | Strategic Communications CV</title>
+
+<style>
+:root{
+  --bg:#0B0F1A;
+  --text:#EAF1FF;
+  --muted:rgba(234,241,255,0.72);
+  --accent:#6EA8FF;
+  --line:rgba(255,255,255,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter,system-ui,Arial;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:60px 24px;
+}
+
+/* HEADER */
+h1{
+  font-size:46px;
+  line-height:1.1;
+}
+
+h2{
+  margin-top:50px;
+  font-size:22px;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+
+p{
+  color:var(--muted);
+  line-height:1.75;
+  margin-top:10px;
+}
+
+.meta{
+  font-size:12px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:rgba(110,168,255,0.9);
+  margin-bottom:10px;
+}
+
+/* BLOCKS */
+.block{
+  margin-top:18px;
+  padding:18px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:rgba(255,255,255,0.03);
+}
+
+/* EXPERIENCE */
+.job{
+  margin-top:14px;
+  border-left:2px solid var(--line);
+  padding-left:14px;
+}
+
+.job-title{
+  cursor:pointer;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  transition:0.2s;
+  background:rgba(255,255,255,0.02);
+}
+
+.job-title:hover{
+  border-color:var(--accent);
+  transform:translateY(-1px);
+}
+
+.job-content{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:0.4s ease;
+  padding-left:10px;
+}
+
+.job-content.open{
+  max-height:900px;
+  opacity:1;
+  margin-top:10px;
+}
+
+ul{
+  margin-left:18px;
+  color:var(--muted);
+}
+
+li{margin:6px 0;}
+
+.contact{
+  margin-top:40px;
+  padding:18px;
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+a{color:var(--accent);text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="meta">Strategic Communications Profile</div>
+
+<h1>Олександр Капітонов</h1>
+<h1 style="font-size:22px;color:rgba(110,168,255,0.9);margin-top:6px;">
+PR / Communications / Public Affairs Specialist
+</h1>
+
+<div class="block">
+<p>
+Фахівець із понад 10-річним досвідом у сферах комунікацій, PR, медіавзаємодії,
+розвитку партнерств та координації проєктів у державному, громадському, благодійному
+та дослідницькому секторах.
+</p>
+
+<p>
+Маю досвід розроблення PR-стратегій, організації інформаційних кампаній,
+взаємодії зі ЗМІ, органами влади, громадськими організаціями та медичними установами.
+</p>
+</div>
+
+<!-- COMPETENCIES -->
+<h2>Ключові компетенції</h2>
+
+<div class="block">
+<ul>
+<li>Розробка та впровадження PR- і комунікаційних стратегій</li>
+<li>Взаємодія зі ЗМІ та медіа-комунікації</li>
+<li>Організація пресзаходів, інтерв’ю, брифінгів</li>
+<li>Розвиток партнерств та переговори</li>
+<li>Координація контенту та інформаційних кампаній</li>
+<li>Аналітичні та звітні матеріали</li>
+<li>Соціологічні дослідження та аналіз даних</li>
+<li>Медіамоніторинг та інформаційна аналітика</li>
+</ul>
+</div>
+
+<!-- EXPERIENCE -->
+<h2>Досвід роботи</h2>
+
+<!-- BIOCLUSTER -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+ДП «БІОКЛАСТЕР» — Начальник відділу комунікацій (2022–2023)
+</div>
+<div class="job-content">
+
+<ul>
+<li>Розробка та впровадження PR-стратегії підприємства</li>
+<li>Організація комунікаційних заходів</li>
+<li>Координація стратегічних сесій та планування розвитку</li>
+<li>Взаємодія зі ЗМІ та підготовка інформаційних матеріалів</li>
+<li>Розвиток міжнародних та регіональних партнерств</li>
+<li>Аналітика ринку біотехнологій та підготовка звітів</li>
+</ul>
+
+</div>
+</div>
+
+<!-- UKRAINEINVEST -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+ДУ «UkraineInvest» — Менеджер з комунікацій (2022)
+</div>
+<div class="job-content">
+
+<ul>
+<li>Регіональні та національні медіа-комунікації</li>
+<li>Підготовка новин та пресматеріалів</li>
+<li>Медіамоніторинг та аналітика інформаційного поля</li>
+<li>Організація пресбрифінгів та заходів</li>
+<li>Координація публічних активностей керівництва</li>
+</ul>
+
+</div>
+</div>
+
+<!-- NGO -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+БФ «Прямуй за серцем» — Менеджер з комунікацій
+</div>
+<div class="job-content">
+
+<ul>
+<li>Розробка комунікаційної стратегії фонду</li>
+<li>Інформаційний супровід діяльності</li>
+<li>Взаємодія з партнерами</li>
+<li>Медіа-позиціонування проєктів</li>
+</ul>
+
+</div>
+</div>
+
+<!-- 100% LIFE -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+БО «100% ЖИТТЯ ДНІПРО»
+</div>
+<div class="job-content">
+
+<ul>
+<li>PR-стратегії та комунікації проєктів</li>
+<li>Контент та медіа-продукція</li>
+<li>Організація заходів</li>
+<li>Взаємодія з медичними установами</li>
+</ul>
+
+</div>
+</div>
+
+<!-- GOVERNMENT -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+Дніпровська міська рада — Спеціаліст (2017–2018)
+</div>
+<div class="job-content">
+
+<ul>
+<li>Комунікація соціального проєкту «Університет третього віку»</li>
+<li>PR та медіа-висвітлення</li>
+<li>Робота зі стейкхолдерами</li>
+</ul>
+
+</div>
+</div>
+
+<!-- NGO LONG TERM -->
+<div class="job">
+<div class="job-title" onclick="toggle(this)">
+ГО «Інститут досліджень громадянського суспільства» (2014–дотепер)
+</div>
+<div class="job-content">
+
+<ul>
+<li>Координація соціологічних досліджень</li>
+<li>Розробка PR-підходів</li>
+<li>Взаємодія з органами влади та ГО</li>
+</ul>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+<h2>Освіта</h2>
+
+<div class="block">
+<p><b>Дніпропетровський національний університет ім. О. Гончара</b><br>
+Соціологія (2007–2012)</p>
+
+<p><b>Дніпропетровський державний університет внутрішніх справ</b><br>
+Правознавство (2004–2007)</p>
+</div>
+
+<!-- CONTACT -->
+<h2>Контакти</h2>
+
+<div class="contact">
+<p>Email: <a href="mailto:kapitonovawa@gmail.com">kapitonovawa@gmail.com</a></p>
+<p>Phone: <a href="tel:+380639416921">+38 063 941 69 21</a></p>
+</div>
+
+</div>
+
+<script>
+function toggle(el){
+  const content = el.nextElementSibling;
+
+  document.querySelectorAll('.job-content').forEach(c=>{
+    if(c!==content) c.classList.remove('open');
+  });
+
+  content.classList.toggle('open');
+}
+</script>
+
+</body>
+</html>
